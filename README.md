@@ -1,5 +1,7 @@
 # bedrock-finder
 
+> **下载**：见 [Releases](https://github.com/Sylph-XiErF/bedrock-finder/releases)——`bedrock-finder-gui.exe`（桌面界面）/ `bedrock-finder.exe`（命令行）。
+
 Minecraft Java 版 **基岩图案查找器**。给定图案，扫描区块范围，找出匹配的坐标。
 
 - **1.12 – 1.12.2**：精确（基岩只依赖区块坐标，与世界种子无关）
