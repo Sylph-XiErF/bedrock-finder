@@ -1,0 +1,27 @@
+[package]
+name = "bedrock-finder"
+version = "1.0.0"
+edition = "2021"
+description = "Minecraft bedrock pattern finder (1.12 and 1.18 - 26.3, exact worldgen RNG)"
+
+[[bin]]
+name = "bedrock-finder"
+path = "src/main.rs"
+
+[[bin]]
+name = "bedrock-finder-gui"
+path = "src/gui.rs"
+
+[dependencies]
+# 关掉 default_fonts：egui 内嵌的 NotoSans + emoji 在 .rdata 里占约 1.5 MB，
+# 而我们本来就在运行时从系统读 simhei.ttf，那份内置字体用不到。
+eframe = { version = "0.32", default-features = false, features = ["glow"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+
+
